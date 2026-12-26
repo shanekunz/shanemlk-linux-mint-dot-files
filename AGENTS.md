@@ -173,6 +173,7 @@ All three harnesses share one set of global skills. Codex is the primary OpenAI 
 These scripts are for system maintenance, not package installation:
 - `scripts/backup-system-state.sh` - Backup OpenClaw, HomeAssistant, secrets (encrypted)
 - `scripts/setup-homeassistant.sh` - Create HomeAssistant + Matter Docker containers
+- `scripts/setup-firewall-peanut.sh` - Firewall for peanut only; keep its rules and the table in `FIREWALL.md` in sync
 - `scripts/fix-keyring.sh` - Fix GNOME keyring password prompts on i3
 
 ## Important Notes

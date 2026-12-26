@@ -610,6 +610,11 @@ This creates an **encrypted archive** in `~/system-backup/` containing:
 
 Upload the encrypted backup to your cloud storage (iCloud, Google Drive, etc.) for disaster recovery.
 
+## Firewall (peanut only)
+
+`./scripts/setup-firewall-peanut.sh` refuses incoming connections except the few
+listed in [FIREWALL.md](FIREWALL.md). Undo: `sudo ufw disable`.
+
 ## Dotfiles Backup
 
 The `stow-dotfiles.sh` script automatically backs up existing dotfiles before deployment:
